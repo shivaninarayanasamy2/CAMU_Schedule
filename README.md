@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date19.12.2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,9 +31,116 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CAMU Schedule</title>
 
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                CAMU Schedule
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-5">
+
+        <h2 class="text-center text-primary mb-4">
+            Student Class Timetable
+        </h2>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-hover text-center align-middle">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Day</th>
+                        <th>9:00 - 10:00</th>
+                        <th>10:00 - 11:00</th>
+                        <th>11:00 - 12:00</th>
+                        <th>12:00 - 1:00</th>
+                        <th>1:00 - 2:00</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>Monday</th>
+                        <td>Mathematics</td>
+                        <td>Physics</td>
+                        <td>Programming</td>
+                        <td>Lunch</td>
+                        <td>English</td>
+                    </tr>
+
+                    <tr>
+                        <th>Tuesday</th>
+                        <td>C Programming</td>
+                        <td>Mathematics</td>
+                        <td>Physics</td>
+                        <td>Lunch</td>
+                        <td>Lab</td>
+                    </tr>
+
+                    <tr>
+                        <th>Wednesday</th>
+                        <td>English</td>
+                        <td>Programming</td>
+                        <td>Mathematics</td>
+                        <td>Lunch</td>
+                        <td>Physics</td>
+                    </tr>
+
+                    <tr>
+                        <th>Thursday</th>
+                        <td>Physics</td>
+                        <td>English</td>
+                        <td>Programming</td>
+                        <td>Lunch</td>
+                        <td>Mathematics</td>
+                    </tr>
+
+                    <tr>
+                        <th>Friday</th>
+                        <td>Mathematics</td>
+                        <td>Lab</td>
+                        <td>English</td>
+                        <td>Lunch</td>
+                        <td>Programming</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center p-3 mt-5">
+        <p class="mb-0">Created by: Shivani</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+```
 
 ## OUTPUT:
+<img width="1912" height="972" alt="image" src="https://github.com/user-attachments/assets/4481e977-9982-4121-a0cb-9269351cbe1b" />
 
 
 ## RESULT:
